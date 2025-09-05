@@ -9,12 +9,12 @@ Here you’ll find key resources, guides, and notes related to our coursework an
 - [About This Repository](#about-this-repository)
 - [Getting Started](#getting-started)
 - [Class Notes](#class-notes)
-- [Assignments](#assignments)
-- [Projects](#projects)
 - [Resources](#resources)
 - [Contributing](#contributing)
 
 ---
+
+
 
 ## 📝 About This Repository
 This repository contains:
