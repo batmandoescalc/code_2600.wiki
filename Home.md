@@ -1,7 +1,7 @@
-# 📘 Data Science Class Wiki
+# 📘 CSE 2600: Introduction to Data Science and Engineering
 
-Welcome to the **Data Science Class** wiki!  
-Here you’ll find key resources, guides, and notes related to our coursework and project work.  
+Welcome to the **CSE 2600** wiki!  
+Here you’ll find key resources, guides, and notes related to our course.  
 
 ---
 
