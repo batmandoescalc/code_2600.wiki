@@ -8,9 +8,9 @@ Here you’ll find key resources, guides, and notes related to our course.
 ## 📂 Table of Contents
 - [About This Repository](#about-this-repository)
 - [Getting Started](#getting-started)
-- [Class Notes](#class-notes)
-- [Resources](#resources)
-- [Contributing](#contributing)
+- [Selected Class Notes](#selected-class-notes)
+- [External Resources](#external-resources)
+- [How to Contribute](#how-to-contribute)
 
 ---
 
@@ -18,10 +18,10 @@ Here you’ll find key resources, guides, and notes related to our course.
 
 ## 📝 About This Repository
 This repository contains:
-- Lecture notes
-- Assignments and solutions
-- Sample datasets
-- Project templates
+- Code used for demonstrations in class
+- Templates for completing homework assignments
+- Selected notes from lecture
+
 
 
 
