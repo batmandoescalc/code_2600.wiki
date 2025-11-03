@@ -26,9 +26,11 @@ This repository contains:
 If you're new to Git and Github, no worries! Follow these steps:
 1. Go to the ``Code" tab for this repo and find the _Fork_ link near the top right corner. This will make a copy of my **code_2600** repository into your Github account. 
 2. Go to **your** Github homepage and navigate to the newly copied **code_2600** repository. Click the green ``Code" near the top right and copy the URL to _clone_.
-![clone](https://github.com/user-attachments/assets/5f2748e5-14da-4acf-87fc-e815a07d9a90)
+<img src="https://github.com/user-attachments/assets/5f2748e5-14da-4acf-87fc-e815a07d9a90" alt="Obtaining a URL to clone" width="25%">
+
 3. Open VS Code and click ``Clone Git Repository" on the Welcome page. Paste the URL in the search bar at the top of the screen.
-![vs_code_clone](https://github.com/user-attachments/assets/f1d32abe-1d74-43f4-a49c-6f707cc7a88a)
+<img src="https://github.com/user-attachments/assets/f1d32abe-1d74-43f4-a49c-6f707cc7a88a" alt="Cloning a repo in VS Code" width="25%">
+
 
 
 
