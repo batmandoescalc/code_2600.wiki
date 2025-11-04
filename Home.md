@@ -41,7 +41,7 @@ If you're new to Git and Github, no worries! Follow these steps:
 
 ## How to Contribute
 
-Every is welcomed to propose changes to the code in this repository! Here are some steps for doing so:
+### Proposing code changes:
 1. First be sure to **commit** any changes to your local repository (cloned onto your machine). 
 2. You can then **push** these changes to your remote repository on Github (which should be a copy of my repo forked into your account). 
 3. From your own account, navigate to **Pull requests** at the top. 
@@ -49,6 +49,12 @@ Every is welcomed to propose changes to the code in this repository! Here are so
 
 This will allow me to review your changes, test them on a development branch (rather than the "main" user-facing branch), and provide any comments as needed. 
 
+### Opening an [issue](https://github.com/batmandoescalc/code_2600/issues):
+* If you think you found an error in a segment of the code in this repo, please feel free to open an issue and use the "bug" label. Describe the error(s) that you encounter and the name of the script containing it.
+* If you have an idea for a new tool or modification to the code but haven't had the chance to create these changes in your own repo, you can open an issue with the "enhancement" label. 
+* If you have a question about something in this repo, you can open an issue with the "question" label. Be sure to scroll through open (and closed) issues first, because another person may have had the same question.
+
+Be sure to tag me in an issue if you'd like a quick response.
 
 
 
